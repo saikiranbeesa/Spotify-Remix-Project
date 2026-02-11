@@ -1,0 +1,162 @@
+/* MAIN WRAPPER */
+.home-main {
+  display: flex;
+  background-color: #121212;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* RIGHT CONTENT CONTAINER */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  background-color: #181818;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* SECTION TITLE */
+.container-heading {
+  font-family: Assistant;
+  font-weight: 700;
+  font-size: 24px;
+  margin: 10px 0;
+  color: #ffffff;
+}
+
+/* LIST SECTIONS */
+.list-container {
+  margin-bottom: 32px;
+}
+
+/* GRID LIST */
+.ul-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 20px;
+  padding-left: 0;
+  margin-top: 15px;
+}
+
+/* CARD STYLE */
+.li-element {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background-color: #202020;
+  padding: 12px;
+  border-radius: 10px;
+
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+/* Spotify Hover */
+.li-element:hover {
+  transform: scale(1.05);
+  background-color: #252525;
+  box-shadow: 0 0 12px rgba(29, 185, 84, 0.5);
+}
+
+/* IMAGES */
+.image-editor,
+.image-genre {
+  width: 130px;
+  height: 130px;
+
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;
+
+  transition: 0.25s ease;
+}
+
+.li-element:hover .image-editor,
+.li-element:hover .image-genre {
+  transform: scale(1.05);
+}
+
+/* TITLE TEXT */
+.title-name {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 14px;
+  align-self: center;
+  color: #f1f5f9;
+  width: 100%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* Links */
+.Editor-link {
+  text-decoration: none;
+  width: 100%;
+}
+
+/* BACK BUTTON (if any page uses this class) */
+.backButton {
+  font-family: Assistant;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ======== RESPONSIVE BREAKPOINTS ======== */
+
+/* Mobile (up to 480px) */
+@media screen and (max-width: 480px) {
+  .container-heading {
+    font-size: 20px;
+  }
+
+  .ul-list {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 15px;
+  }
+
+  .image-editor,
+  .image-genre {
+    width: 110px;
+    height: 110px;
+  }
+
+  .li-element {
+    padding: 10px;
+    margin-right: 20px;
+  }
+}
+
+/* Tablet (481px – 768px) */
+@media screen and (max-width: 768px) {
+  .ul-list {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+
+  .image-editor,
+  .image-genre {
+    width: 120px;
+    height: 120px;
+  }
+
+  .li-element {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+/* Large Desktop */
+@media screen and (min-width: 1200px) {
+  .ul-list {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+
+  .image-editor,
+  .image-genre {
+    width: 150px;
+    height: 150px;
+  }
+}

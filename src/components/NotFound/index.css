@@ -1,0 +1,52 @@
+.not-found-bg-container {
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px;
+}
+.not-fount-heading {
+  color: white;
+  font-family: 'Roboto';
+  font-size: 22px;
+  text-align: center;
+  margin-top: 250px;
+}
+
+.NotFound-container {
+  display: flex;
+  background-color: #181818;
+}
+
+.NotFound-img {
+  width: 50%;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  cursor: pointer;
+  font-family: Assistant;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  margin-left: 20px;
+}
+
+.Editor-link {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+@media screen and (max-width: 600px) {
+  .NotFound-img {
+  width: 100px;
+}
+
+}

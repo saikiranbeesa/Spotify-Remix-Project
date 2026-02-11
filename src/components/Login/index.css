@@ -1,0 +1,221 @@
+/* RESET */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  font-family: 'Helvetica', sans-serif;
+}
+
+/* MAIN CONTAINER */
+.login-container {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/spotify-remix-login-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* LOGIN CARD */
+.login-form {
+  width: 100%;
+  max-width: 380px;
+  background-color: rgba(24, 24, 24, 0.92);
+  padding: 35px 25px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  transition: 0.3s ease;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.45);
+}
+
+/* Spotify Glow Hover */
+.login-form:hover {
+  box-shadow: 0 0 30px #1db95488;
+  transform: scale(1.01);
+}
+
+/* Shake Animation */
+.shake {
+  animation: shakeAnim 0.4s ease-in-out;
+}
+
+@keyframes shakeAnim {
+  0% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-8px);
+  }
+  40% {
+    transform: translateX(8px);
+  }
+  60% {
+    transform: translateX(-8px);
+  }
+  80% {
+    transform: translateX(8px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* LOGO */
+.login-logo {
+  width: 150px;
+  margin-bottom: 15px;
+}
+
+/* HEADING */
+.login-heading {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* LABEL */
+.label {
+  color: #d3d3d3;
+  font-size: 14px;
+  margin-bottom: 6px;
+  align-self: flex-start;
+}
+
+/* INPUT */
+.login-input {
+  width: 94%;
+  height: 40px;
+  padding: 0 12px;
+
+  margin-bottom: 16px;
+  background-color: #303030;
+  border: 1px solid #444;
+  border-radius: 6px;
+
+  color: #fff;
+  font-size: 15px;
+  margin-left: -5px;
+  transition: 0.25s;
+}
+
+.login-input-pass {
+  width: 94%;
+  height: 40px;
+  padding: 0 12px;
+
+  margin-bottom: 16px;
+  background-color: #303030;
+  border: 1px solid #444;
+  border-radius: 6px;
+
+  color: #fff;
+  font-size: 15px;
+
+  transition: 0.25s;
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: #1db954;
+  box-shadow: 0 0 7px #1db954a5;
+}
+
+/* PASSWORD WITH EYE ICON */
+.password-wrapper {
+  width: 100%;
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #ccc;
+  background-color: transparent;
+  border: solid 0px;
+}
+
+/* BUTTON */
+.login-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+
+  border: none;
+  border-radius: 8px;
+  background-color: #1db954;
+  color: white;
+
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.25s ease-in-out;
+}
+
+.login-button:hover:not(:disabled) {
+  background-color: #19a54a;
+  transform: scale(1.02);
+}
+
+.login-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* LOADING SPINNER */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #fff;
+  border-top-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* ERROR MESSAGE */
+.error-msg {
+  margin-top: 12px;
+  color: #ff4d4d;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+  .login-input-pass {
+    width: 92%;
+  }
+
+  .login-input {
+    width: 92%;
+    margin-left: 2px;
+  }
+}
+
+@media (min-width: 992px) {
+  .login-form {
+    max-width: 450px;
+    padding: 55px;
+  }
+}

@@ -1,0 +1,173 @@
+/* MAIN LAYOUT */
+.category-bg {
+  display: flex;
+  background-color: #000;
+  min-height: 100vh;
+  color: #fff;
+}
+
+.category-content {
+  width: 100%;
+  padding: 25px;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+/* HEADING */
+.category-heading {
+  font-family: Assistant;
+  font-weight: 700;
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+/* GRID LIST FOR DESKTOP */
+.category-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  padding-left: 0;
+  gap: 25px;
+}
+
+/* CARD (DESKTOP ONLY) */
+.category-listItem {
+  text-align: center;
+  background-color: #202020;
+  padding: 14px;
+  border-radius: 12px;
+  transition: 0.25s ease-in-out;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.category-listItem:hover {
+  transform: translateY(-5px);
+  background-color: #242424;
+  box-shadow: 0 0 12px rgba(29, 185, 84, 0.55);
+}
+
+/* IMAGE */
+.category-image {
+  width: 140px;
+  height: 140px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* CARD TEXT */
+.category-title {
+  color: #ffffff;
+  font-family: Assistant;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tracks-heading {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* LINK RESET */
+.category-link {
+  text-decoration: none;
+  color: inherit;
+}
+/* ========================= */
+/* 📱 PERFECT MOBILE DESIGN  */
+/* Matches your screenshot   */
+/* ========================= */
+
+@media screen and (max-width: 600px) {
+  .category-content {
+    padding: 10px 5px 70px 5px;
+  }
+
+  .category-heading {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  /* Convert grid → vertical list */
+  .category-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding-left: 0;
+  }
+
+  .category-link {
+    display: flex;
+    align-items: center;
+    background: transparent;
+    padding: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    gap: 15px;
+  }
+
+  .category-listItem {
+    display: flex;
+    align-items: center;
+    background: transparent;
+    padding: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    gap: 15px;
+  }
+
+  /* LIST ITEM HOVER */
+  .category-listItem:hover {
+    background-color: #1a1a1a;
+    transform: none;
+    box-shadow: none;
+  }
+
+  .category-image {
+    width: 58px;
+    height: 58px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+
+  .category-text-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .category-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+    text-align: left;
+    color: #fff;
+  }
+
+  .tracks-heading {
+    font-size: 13px;
+    margin-top: 3px;
+    text-align: left;
+    color: #b0b9c8;
+  }
+
+  /* Back button spacing */
+  .back-btn {
+    margin-bottom: 10px;
+    font-size: 15px;
+  }
+}

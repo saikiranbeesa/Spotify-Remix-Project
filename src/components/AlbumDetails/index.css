@@ -1,0 +1,327 @@
+/* MAIN LAYOUT */
+.album-bg {
+  display: flex;
+  background-color: #000;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* CONTENT AREA */
+.album-content {
+  width: 100%;
+  padding: 20px;
+  padding-bottom: 120px; /* space for player bar */
+}
+
+/* BACK BUTTON */
+.back-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* ALBUM HEADER */
+.album-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.album-cover {
+  width: 210px;
+  height: 210px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.album-tag {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.album-title {
+  font-size: 38px;
+  font-weight: 700;
+  margin: 5px 0;
+}
+
+.album-artist {
+  font-size: 16px;
+  color: #bbb;
+}
+
+/* TABLE HEADERS */
+.album-table-head {
+  display: grid;
+  grid-template-columns: 60px 1fr 90px 150px 120px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #333;
+  margin-top: 30px;
+  color: #ddd;
+}
+
+/* TRACK LIST */
+.album-list {
+  margin-top: 10px;
+  padding-left: 0;
+}
+
+.album-row {
+  display: grid;
+  grid-template-columns: 60px 1fr 90px 150px 120px;
+  padding: 12px 0;
+  border-bottom: 1px solid #222;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.album-row:hover {
+  background: #1a1a1a;
+}
+
+.active-glow {
+  background: #1a1a1a;
+  box-shadow: 0 0 10px rgba(29, 185, 84, 0.5);
+}
+
+/* Popularity bars */
+.popularity-bars {
+  display: flex;
+  margin-top: 10px;
+}
+.track-level {
+  display: flex;
+  gap: 3px;
+}
+
+.bar {
+  width: 4px;
+  height: 16px;
+  border-radius: 4px;
+  background-color: #9aa5b1;
+  margin: 1px;
+}
+
+/* BOTTOM PLAYER */
+.player-bar {
+  position: fixed;
+  bottom: 0;
+  left: 120px; /* Sidebar width in your app */
+  right: 0;
+  background-color: #181818;
+  padding: 15px 20px;
+  border-top: 1px solid #333;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.player-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.player-thumb {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.player-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.player-artist {
+  font-size: 13px;
+  color: #ccc;
+}
+
+/* CENTER PLAYER */
+.player-center {
+  width: 40%;
+  text-align: center;
+}
+
+.play-btn {
+  background: #1db954;
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.play-icon {
+  color: #000;
+  font-size: 16px;
+}
+
+.seek-slider {
+  width: 100%;
+}
+
+/* RIGHT VOLUME */
+.player-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.volume-slider {
+  width: 120px;
+}
+
+/* ------------------------- */
+/* 📱 MOBILE RESPONSIVE VIEW */
+/* ------------------------- */
+
+@media screen and (max-width: 600px) {
+  .album-content {
+    padding: 15px;
+  }
+
+  /* Back button */
+  .back-btn {
+    margin-bottom: 12px;
+  }
+
+  /* Album header centered like screenshot */
+  .album-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+
+  .album-cover {
+    width: 180px;
+    height: 180px;
+    border-radius: 12px;
+  }
+
+  .album-title {
+    font-size: 28px;
+    margin: 0;
+  }
+
+  .index {
+    display: none;
+  }
+
+  .album-artist {
+    font-size: 15px;
+    color: #bcc2cc;
+  }
+
+  /* Track table simplified */
+  .album-table-head {
+    display: none; /* Hide header on mobile */
+  }
+
+  /* Track list layout like screenshot */
+  .album-list {
+    padding: 0;
+    margin-top: 10px;
+  }
+
+  .album-row {
+    display: flex;
+    flex-direction: column;
+    padding: 12px 0;
+    border-bottom: 1px solid #1e1e1e;
+    gap: 4px;
+  }
+
+  .album-row p {
+    margin: 0;
+    line-height: 18px;
+  }
+
+  .index {
+    font-size: 13px;
+    color: #aaa;
+  }
+
+  .track-name {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .artist-name {
+    font-size: 13px;
+    color: #b5b5b5;
+  }
+
+  /* Time shown on right side like screenshot */
+  .track-album {
+    align-self: flex-end;
+    font-size: 12px;
+    color: #d0d0d0;
+    background-color: #1e1e1e;
+    padding: 3px 8px;
+    border-radius: 4px;
+  }
+
+  /* Hide popularity bars on mobile */
+  .track-level {
+    display: none;
+  }
+
+  /* Responsive bottom player */
+  .player-bar {
+    left: 0;
+    right: 0;
+    padding: 12px 15px;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .player-left {
+    gap: 8px;
+  }
+
+  .player-thumb {
+    width: 45px;
+    height: 45px;
+  }
+
+  .player-title {
+    font-size: 14px;
+  }
+
+  .player-artist {
+    font-size: 12px;
+  }
+
+  .player-center {
+    width: 45%;
+  }
+
+  .seek-slider {
+    width: 100%;
+  }
+
+  .player-right {
+    width: 20%;
+    justify-content: flex-end;
+  }
+
+  .volume-slider {
+    width: 70px;
+  }
+}

@@ -1,0 +1,358 @@
+.pd-bg {
+  display: flex;
+  background-color: #000;
+  min-height: 100vh;
+  color: #fff;
+}
+
+.pd-content {
+  width: 100%;
+  padding: 20px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  cursor: pointer;
+  font-family: Assistant;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+
+.back-icon {
+  font-size: 22px;
+  margin-right: 6px;
+}
+
+.pd-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pd-cover {
+  width: 180px;
+  height: 180px;
+  border-radius: 6px;
+}
+
+.pd-editor {
+  color: #aaa;
+  margin-bottom: 4px;
+}
+
+.pd-title {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.pd-table-header {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 80px 300px 150px 200px 200px 100px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #333;
+  color: #ccc;
+  font-family: Assistant;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0px;
+}
+
+.pd-list {
+  margin-top: 10px;
+  margin-left: 0px;
+}
+
+.pd-row {
+  display: grid;
+  grid-template-columns: 50px 290px 150px 190px 190px 200px;
+  padding: 0px;
+  border-bottom: 1px solid #222;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-left: 0px;
+  font-family: Assistant;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+
+.pd-row:hover {
+  background-color: #1e1e1e;
+}
+
+.active-glow {
+  background-color: #1e1e1e;
+  animation: glow 1.5s infinite alternate ease-in-out;
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 6px #1db954;
+  }
+  100% {
+    box-shadow: 0 0 14px #1db954;
+  }
+}
+
+/* Music Player */
+.player-bar {
+  position: fixed;
+  bottom: 0;
+  left: 120px;
+  right: 0;
+  background-color: #181818;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 25px;
+  align-items: center;
+  border-top: 1px solid #222;
+}
+
+.player-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.player-thumb {
+  width: 55px;
+  height: 55px;
+  border-radius: 4px;
+}
+
+.player-title {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.player-artist {
+  font-size: 13px;
+  color: #bbb;
+}
+
+.player-center {
+  width: 45%;
+  text-align: center;
+}
+
+.time-text {
+  font-size: 12px;
+  color: #ccc;
+  margin-bottom: 4px;
+}
+
+.seek-slider {
+  width: 90%;
+  accent-color: #1db954;
+}
+
+.player-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.volume-icon {
+  font-size: 20px;
+}
+
+.volume-slider {
+  width: 120px;
+  accent-color: #1db954;
+}
+
+.largeView {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pd-table-header,
+  .pd-row {
+    grid-template-columns: 40px 1fr 80px 120px 100px;
+  }
+
+  .player-center {
+    width: 35%;
+  }
+}
+
+.largeView {
+  display: inline;
+}
+
+.play-btn {
+  background: #1db954;
+  border: none;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 6px;
+}
+
+.play-btn:hover {
+  opacity: 0.85;
+}
+
+.play-icon {
+  color: #000;
+  font-size: 18px;
+}
+
+.largeView {
+  display: none;
+}
+/* =============================== */
+/* 📱 MOBILE RESPONSIVE PLAYLIST   */
+/* Matches your screenshot design  */
+/* =============================== */
+
+@media screen and (max-width: 600px) {
+  .pd-content {
+    padding: 15px;
+  }
+
+  /* Header Section */
+  .pd-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .pd-cover {
+    width: 170px;
+    height: 170px;
+    border-radius: 10px;
+  }
+
+  .pd-title {
+    font-size: 26px;
+    margin-top: 10px;
+  }
+
+  .pd-description {
+    font-size: 13px;
+    color: #ccc;
+  }
+
+  /* Hide table header on mobile */
+  .pd-table-header {
+    display: none;
+  }
+
+  /* Track List */
+  .pd-list {
+    margin-top: 20px;
+    padding-left: 0;
+  }
+
+  .pd-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: row;
+    padding: 12px 0;
+    border-bottom: 1px solid #222;
+  }
+
+  .pd-row p {
+    margin: 0;
+    font-size: 15px;
+  }
+
+  /* Left: Track name + artist */
+  .pd-row p:nth-child(2) {
+    font-weight: 700;
+  }
+
+  .pd-row p:nth-child(5) {
+    font-size: 13px;
+    color: #a5b0c0;
+  }
+
+  /* Right: Time only */
+  .pd-row p:nth-child(4),
+  .pd-row p:nth-child(6),
+  .pd-row p:nth-child(3) {
+    display: none; /* Album + Added removed on mobile */
+  }
+
+  /* Show only time (duration) */
+  .pd-row p:last-child {
+    display: block;
+    margin-left: auto;
+    font-size: 14px;
+    color: #ccc;
+  }
+
+  /* Active track glow */
+  .active-glow {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+  }
+
+  /* Bottom Player */
+  .player-bar {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+  }
+
+  .player-left {
+    gap: 10px;
+  }
+
+  .player-thumb {
+    width: 45px;
+    height: 45px;
+  }
+
+  .player-title {
+    font-size: 14px;
+  }
+
+  .player-artist {
+    font-size: 12px;
+  }
+
+  .player-center {
+    width: 40%;
+  }
+
+  .play-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .seek-slider {
+    width: 100%;
+  }
+
+  .player-right {
+    display: none; /* Hide volume on mobile */
+  }
+
+  .index {
+    display: none;
+  }
+
+  .largeView {
+    display: inline;
+  }
+}

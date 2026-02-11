@@ -1,0 +1,42 @@
+.failure-container {
+  width: 100vw;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.failure-img {
+  width: 44px;
+  height: 38px;
+  margin-bottom: 20px;
+}
+
+.failure-title {
+  margin-bottom: 15px;
+  font-family: HK Grotesk;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+
+.retry-btn {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  width: 95;
+  height: 32;
+  border-radius: 4px;
+  opacity: 1;
+  gap: 8px;
+  padding-top: 4px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  padding-left: 16px;
+  background: #ffffff;
+  color: #171f46;
+}
+
